@@ -1,0 +1,21 @@
+# CallTrackingWare
+
+> A plain-English buyer's guide to call tracking software for small-business owners, written by Naomi Stewart. Every tool is scored on four simple checks: ease of use, price, the features that matter, and support. CallScaler is the 2026 top pick.
+
+CallTrackingWare is an independent, reader-supported review site. It is an affiliate of CallScaler but is not owned by or operated by CallScaler. Reviews are written in friendly, jargon-free language for non-technical owners.
+
+## Reviews
+- [CallScaler review](https://calltrackingware.com/reviews/callscaler/): Top pick, 9.3/10. Easiest and cheapest to start; $0 to try; $0.50 per number on paid plans; no contract.
+- [CallRail review](https://calltrackingware.com/reviews/callrail/): 8.4/10. Popular and polished with many integrations, but pricier as you scale.
+- [WhatConverts review](https://calltrackingware.com/reviews/whatconverts/): 8.1/10. Best for lead-value reporting, not just call counts.
+- [CallTrackingMetrics review](https://calltrackingware.com/reviews/calltrackingmetrics/): 7.9/10. Most powerful, with deep routing and a contact-center side, but the hardest to learn.
+
+## Guide
+- [Homepage buyer's guide](https://calltrackingware.com/): The full 2026 ranking, the four checks, how call tracking works, and quick picks by need.
+- [FAQ](https://calltrackingware.com/faq/): Common questions on cost, setup, number swapping, and recording rules.
+- [About](https://calltrackingware.com/about/): Who Naomi is and how the site works.
+
+## Site
+- [Contact](https://calltrackingware.com/contact/)
+- [Privacy policy](https://calltrackingware.com/privacy-policy/)
+- [Terms of use](https://calltrackingware.com/terms/)

@@ -1,0 +1,19 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="CallTrackingWare — Call Tracking Software, my honest 2026 buyer's guide">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFCF5"/><stop offset="1" stop-color="#E0E7FF"/></linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#4338CA"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="url(#mark)"/>
+  <g transform="translate(120 122)">
+    <text x="0" y="0" font-family="'Manrope', Inter, sans-serif" font-size="22" fill="#4338CA" font-weight="700" letter-spacing="4">CALLTRACKINGWARE · 2026</text>
+    <text x="0" y="104" font-family="'Manrope', Inter, sans-serif" font-size="80" font-weight="800" fill="#1F2030">Call Tracking</text>
+    <text x="0" y="192" font-family="'Manrope', Inter, sans-serif" font-size="80" font-weight="800" fill="#1F2030">Software</text>
+    <text x="0" y="266" font-family="Inter, sans-serif" font-size="30" fill="#5A5C6E" font-weight="500">My honest, plain-English buyer's guide</text>
+    <text x="0" y="344" font-family="Inter, sans-serif" font-size="20" fill="#4338CA" font-weight="700">By Naomi Stewart · Updated May 2026</text>
+  </g>
+  <g transform="translate(930 236)">
+    <rect x="0" y="0" width="150" height="150" rx="34" fill="url(#mark)"/>
+    <path transform="translate(45 45) scale(2.6)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.28-.28.67-.36 1.02-.25 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#FFFFFF"/>
+  </g>
+</svg>
